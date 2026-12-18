@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: Claude Quota Pilot</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 44rem; margin: 3rem auto; padding: 0 1.2rem;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  h1 { font-size: 1.6rem; margin-top: 2.5rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  code { font-size: .92em; background: rgba(127,127,127,.18); padding: .1em .35em; border-radius: 4px; }
+  hr { margin: 3rem 0; border: 0; border-top: 1px solid rgba(127,127,127,.35); }
+  li { margin: .3rem 0; }
+</style>
+</head>
+<body>
+<h1>Privacy policy: Claude Quota Pilot</h1>
+<p>Last updated: 17 December 2026. Applies to version 0.6.0 and later.</p>
+<h2>In one line</h2>
+<p>Claude Quota Pilot has no server. Everything it reads stays in your browser profile on your own machine, and nothing is ever sent anywhere.</p>
+<h2>What it reads</h2>
+<p>While you have claude.ai open, the extension reads the usage figures that page already shows you: the percentage of your weekly quota, the per model and session percentages when Claude exposes them, and the time your quota resets. That is the whole list. It does not read your conversations, your prompts, your files, your account details or any other page.</p>
+<h2>Where it goes</h2>
+<p>Into <code>chrome.storage.local</code>, which lives in your browser profile on your computer. At most one reading an hour is kept, for 90 days, so the extension can show what each day consumed. Your settings are stored the same way.</p>
+<h2>What is sent out</h2>
+<p>Nothing. There is no account, no server, no analytics, no telemetry, no advertising, no third party library, and no network request to anyone but claude.ai, which is the page you opened yourself.</p>
+<h2>The optional macOS companion</h2>
+<p>Outside the Chrome Web Store, this project also offers a small local helper so the daily reminder still fires when the browser is closed. It is installed by hand, by you, and it writes the same figures to <code>~/.claude-quota/state.json</code> on your own machine. It sends nothing anywhere either. The version published on the Chrome Web Store does not include it and cannot talk to it.</p>
+<h2>Permissions, and why each one is asked for</h2>
+<ul>
+<li><code>storage</code>: keep your settings and the readings described above.</li>
+<li><code>alarms</code>: wake the extension up on a schedule to check your pace and to send</li>
+<p>the daily reminder at the hour you chose.</p>
+<li><code>notifications</code>: show those alerts.</li>
+<li><code>tabs</code>: open the usage page on its own to refresh the figures when you have</li>
+<p>turned that on, and close it again afterwards.</p>
+<li><code>https://claude.ai/*</code>: read the usage figures on that page, and nowhere else.</li>
+</ul>
+<h2>Deleting your data</h2>
+<p>Removing the extension deletes everything it stored. If you installed the macOS companion, <code>native/uninstall.sh</code> removes it and you can delete <code>~/.claude-quota</code> yourself.</p>
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be published at this address before the change ships.</p>
+<h2>Contact</h2>
+<p>&lt;jmy-systems@damamme.fr&gt;</p>
+<hr>
+<h1>Politique de confidentialité : Claude Quota Pilot</h1>
+<p>Dernière mise à jour : 17 décembre 2026. S'applique à la version 0.6.0 et aux suivantes.</p>
+<h2>En une ligne</h2>
+<p>Claude Quota Pilot n'a aucun serveur. Tout ce qu'il lit reste dans ton profil de navigateur, sur ta machine, et rien n'est jamais envoyé nulle part.</p>
+<h2>Ce qu'il lit</h2>
+<p>Quand claude.ai est ouvert, l'extension lit les chiffres d'usage que la page t'affiche déjà : le pourcentage de ton quota hebdomadaire, les pourcentages par modèle et par session quand Claude les expose, et l'heure de remise à zéro. C'est toute la liste. Elle ne lit ni tes conversations, ni tes requêtes, ni tes fichiers, ni les détails de ton compte, ni aucune autre page.</p>
+<h2>Où ça va</h2>
+<p>Dans <code>chrome.storage.local</code>, c'est-à-dire dans ton profil de navigateur, sur ton ordinateur. Une lecture par heure au maximum est conservée, pendant 90 jours, pour pouvoir montrer la consommation de chaque journée. Tes réglages sont stockés de la même façon.</p>
+<h2>Ce qui sort</h2>
+<p>Rien. Pas de compte, pas de serveur, pas de statistiques, pas de télémétrie, pas de publicité, aucune bibliothèque tierce, et aucune requête réseau vers quiconque en dehors de claude.ai, la page que tu as ouverte toi-même.</p>
+<h2>Le compagnon macOS optionnel</h2>
+<p>En dehors du Chrome Web Store, ce projet propose aussi un petit assistant local pour que le rappel quotidien continue de fonctionner navigateur fermé. Il s'installe à la main, par toi, et il écrit les mêmes chiffres dans <code>~/.claude-quota/state.json</code>, sur ta machine. Lui non plus n'envoie rien nulle part. La version publiée sur le Chrome Web Store ne le contient pas et ne peut pas lui parler.</p>
+<h2>Les autorisations, et pourquoi chacune</h2>
+<ul>
+<li><code>storage</code> : conserver tes réglages et les lectures décrites plus haut.</li>
+<li><code>alarms</code> : réveiller l'extension pour vérifier ton rythme et envoyer le rappel</li>
+<p>quotidien à l'heure que tu as choisie.</p>
+<li><code>notifications</code> : afficher ces alertes.</li>
+<li><code>tabs</code> : ouvrir seule la page d'usage pour rafraîchir les chiffres si tu as</li>
+<p>activé cette option, puis la refermer.</p>
+<li><code>https://claude.ai/*</code> : lire les chiffres d'usage sur cette page, et nulle</li>
+<p>part ailleurs.</p>
+</ul>
+<h2>Supprimer tes données</h2>
+<p>Désinstaller l'extension supprime tout ce qu'elle a stocké. Si tu as installé le compagnon macOS, <code>native/uninstall.sh</code> le retire et tu peux effacer <code>~/.claude-quota</code> toi-même.</p>
+<h2>Modifications</h2>
+<p>Si cette politique change, la nouvelle version sera publiée à cette adresse avant que le changement ne soit livré.</p>
+<h2>Contact</h2>
+<p>&lt;jmy-systems@damamme.fr&gt;</p>
+</body>
+</html>
